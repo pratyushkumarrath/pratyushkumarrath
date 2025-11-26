@@ -1,16 +1,17 @@
-## Hi there 👋
+# Pratyush Kumar Rath
 
-<!--
-**pratyushkumarrath/pratyushkumarrath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst transitioning to Data Scientist — Python | SQL | Scikit-learn | XGBoost | Power BI.
+I build reproducible ML projects (classification, regression, NLP) with clean code, evaluation, and simple demos.
 
-Here are some ideas to get you started:
+## Highlights
+- End-to-end projects: Churn prediction, Demand forecasting, Price prediction.
+- Tools: Python (Pandas, scikit-learn, XGBoost), SQL, Power BI, Streamlit.
+- Looking for: Junior/Mid Data Scientist roles; open to remote/onsite opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio (highlights)
+- [Telecom Churn Analysis](https://github.com/pratyushkumarrath/Telecom-Churn-Analysis) — E2E classification, feature engineering, AUC-based evaluation.
+- [Bike Sharing Demand Prediction](https://github.com/pratyushkumarrath/Bike-Sharing-Demand-Prediction) — regression model, time features, deployment demo.
+
+## Contact
+- Email: pratyush.kumar.rath@outlook.com
+- LinkedIn: https://linkedin.com/in/rpratyushkumar
